@@ -1,0 +1,16 @@
+# Credentials and private keys
+*.pem
+*.ppk
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+.aws/
+.ssh/
+credentials
+# Local artifacts
+*.zip
+*.log
+.DS_Store
+Thumbs.db
