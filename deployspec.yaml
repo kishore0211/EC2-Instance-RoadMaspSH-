@@ -1,0 +1,13 @@
+version: 0.1
+files:
+  - source: /index.html
+    destination: /var/www/html/
+scripts:
+  BeforeDeploy:
+    - location: scripts/before-deploy.sh
+      timeout: 300
+      runas: root
+  AfterDeploy:
+    - location: scripts/after-deploy.sh
+      timeout: 300
+      runas: root
